@@ -1,0 +1,2 @@
+log-generator  ->  Filebeat  ->  Logstash  ->  Elasticsearch  ->  Kibana
+ (logs banata)   (padhta hai)  (todta hai)    (store karta)     (dikhata hai)

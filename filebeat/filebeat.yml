@@ -1,0 +1,17 @@
+filebeat.inputs:
+  - type: filestream
+    id: api-logs
+    paths:
+      - /logs/*.log
+    fields:
+      app: sample-api
+      env: lab
+    fields_under_root: true
+
+processors:
+  - add_host_metadata: ~
+
+output.logstash:
+  hosts: ["logstash:5044"]
+
+logging.level: info
